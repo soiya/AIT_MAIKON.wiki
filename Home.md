@@ -1,1 +1,2 @@
-Welcome to the AIT_MAIKON wiki!
+#プログラム解説用のwiki
+* [[変数]]
