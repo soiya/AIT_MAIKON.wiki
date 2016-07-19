@@ -1,5 +1,5 @@
-#void setup()
-```lang:java
+#ソースコード
+```
 void setup(){
   size(200,200);
   arduino=new Arduino(this,"/dev/cu.usbserial-14P50261");
