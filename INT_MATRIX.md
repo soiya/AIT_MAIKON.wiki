@@ -17,3 +17,6 @@ final int
 [4桁７セグ](http://akizukidenshi.com/download/OSL40562-IR.pdf)を0-9に光らすための定数．<br>
 コメントアウトの0-9の数字がセグに表示される．<br>
 よって二次配列の行に任意の数字(0-9)を入れるとその数字にセグが光る．
+
+###余談
+[4桁７セグ](http://akizukidenshi.com/download/OSL40562-IR.pdf)
