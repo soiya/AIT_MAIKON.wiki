@@ -1,0 +1,33 @@
+#ソースコード
+```
+void buttonRead(){
+  // button behavior
+  if( (arduino.digitalRead(BUTTON1_PIN) == Arduino.HIGH) && task_button_flag){
+    button1State++;
+    delay(200);
+  }
+  if( (arduino.digitalRead(BUTTON2_PIN) == Arduino.HIGH) && task_button_flag){
+    button2State++;
+    delay(100);
+  }
+  if(arduino.digitalRead(BUTTON3_PIN) == Arduino.HIGH){
+    //reset flagment
+    //setting mode -> vaibration = F , 7seg DP flag = T)
+    if(task_button_flag) {task_button_flag = false; vibration_flag = true;}
+    else {task_button_flag = true;vibration_flag = false;}
+    delay(200);
+  }
+  
+  // 7segment display reset
+  // hours
+  if(button1State >= 24){
+    button1State = 0;
+  }
+  // minute
+  if(button2State >= 60){
+    button2State = 0;
+  }
+}
+```
+
+##目的
