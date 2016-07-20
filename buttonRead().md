@@ -2,15 +2,15 @@
 ```
 void buttonRead(){
   // button behavior
-  if( (arduino.digitalRead(BUTTON1_PIN) == Arduino.HIGH) && task_button_flag){
+  if( (arduino.digitalRead(BUTTON1_PIN) == Arduino.HIGH) && task_button_flag){ //1
     button1State++;
     delay(200);
   }
-  if( (arduino.digitalRead(BUTTON2_PIN) == Arduino.HIGH) && task_button_flag){
+  if( (arduino.digitalRead(BUTTON2_PIN) == Arduino.HIGH) && task_button_flag){ //2
     button2State++;
     delay(100);
   }
-  if(arduino.digitalRead(BUTTON3_PIN) == Arduino.HIGH){
+  if(arduino.digitalRead(BUTTON3_PIN) == Arduino.HIGH){ //3
     //reset flagment
     //setting mode -> vaibration = F , 7seg DP flag = T)
     if(task_button_flag) {task_button_flag = false; vibration_flag = true;}
@@ -20,11 +20,11 @@ void buttonRead(){
   
   // 7segment display reset
   // hours
-  if(button1State >= 24){
+  if(button1State >= 24){ //4
     button1State = 0;
   }
   // minute
-  if(button2State >= 60){
+  if(button2State >= 60){ //5
     button2State = 0;
   }
 }
@@ -35,3 +35,5 @@ void buttonRead(){
 バイブ時刻設定モードの時に起動．[[task_button_flag]]←がtureなので<br>
 時、分をカウントしている．[[button1State]]，[[button2State]]と[[setTask()]]を見るとわかる．
 ##if文3つ目
+モード切替判定の要の部分．<br>
+いまどのモードであるのかを[[task_button_flag]]と[[vibration_flag]]で判断している．<br>
