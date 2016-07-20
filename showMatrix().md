@@ -15,7 +15,7 @@ void showMatrix(int a, int b){
     }
     else if(keta == 1){
       for(int i = 0; i < USE_PIN.length; i++){arduino.digitalWrite(USE_PIN[i], INT_MATRIX[a%10][i]);}
-      if(task_button_flag){arduino.digitalWrite(4, 0);}
+      if(task_button_flag){arduino.digitalWrite(4, Arduino.LOW);}
       
       arduino.digitalWrite(SEGU_KETA[keta], Arduino.HIGH);
       delay(5);
