@@ -42,4 +42,18 @@ void showMatrix(int a, int b){
 ```
 
 ##目的
+###個々の定数が深く関係している
+* [[SEGU_KETA]]
+* [[USE_PIN]]
+* [[INT_MATRIX]]
+
+###if文で分岐されているketaについて
+```
+if(keta == 0)
+else if(keta == 1)
+else if(keta == 2)
+else if(keta == 3)
+```
+の分岐は４桁の桁一つ一つを光らすための分岐である．<br>
+
 LEDマトリクスと同じ説明で大丈夫
