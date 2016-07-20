@@ -42,3 +42,4 @@ void showMatrix(int a, int b){
 ```
 
 ##目的
+LEDマトリクスと同じ説明で大丈夫
