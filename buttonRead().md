@@ -38,7 +38,7 @@ void buttonRead(){
 
 ##if文3つ目
 モード切替判定の要の部分．<br>
-A1ピンに繋がれているスイッチ([[BUTTON3_PIN]])を押したら反応する
+A1ピンに繋がれているスイッチ([[BUTTON3_PIN]])を押したら反応する．<br>
 いま，どのモードであるのかを[[task_button_flag]]と[[vibration_flag]]で判断している．<br>
 ###時刻表示モード→バイブ時刻設定モード
 ` else {task_button_flag = true;vibration_flag = false;}`<br>この部分に当たる．<br>
