@@ -31,3 +31,6 @@ void buttonRead(){
 ```
 
 ##目的
+###if文1,2つ目
+バイブ時刻設定モードの時に起動．[[task_button_flag]]←がtureなので<br>
+時、分をカウントしている．[[button1State]]，[[button2State]]と[[set
