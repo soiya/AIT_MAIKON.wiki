@@ -41,9 +41,11 @@ void buttonRead(){
 ###時刻表示モード→バイブ時刻設定モード
 ` else {task_button_flag = true;vibration_flag = false;}`
 この部分に当たる．<br>
-バイブ時刻設定モードに移行するため[[task_button_flag]]はtureになる．
+バイブ時刻設定モードに移行するため[[task_button_flag]]はtureになる．<br>
+バイブ時刻設定中にバイブがご作動するのを防ぐため[[vibration_flag]]はfalseにする．
 ###バイブ時刻設定モード→時刻表示モード
-
+時刻表示モードに移行するため[[task_button_flag]]はfalseになる．<br>
+指定した時刻にバイブを起動できるように[[vibration_flag]]はtrueにする．
 
 ##if文4,5つ目の
 時は0-23,分は0-59表記なのでそれを越さないように初期化処理を行っている．
