@@ -33,11 +33,12 @@ void buttonRead(){
 ##目的
 ###if文1,2つ目
 バイブ時刻設定モードの時に起動．[[task_button_flag]]←がtureなので<br>
-時、分をカウントしている．[[button1State]]，[[button2State]]と[[setTask()]]を見るとわかる．
+バイブを鳴らすために設定する時、分をカウントしている．<br>
+[[button1State]]，[[button2State]]と[[setTask()]]を見るとわかる．
 
 ##if文3つ目
 モード切替判定の要の部分．<br>
-いまどのモードであるのかを[[task_button_flag]]と[[vibration_flag]]で判断している．<br>
+いま，どのモードであるのかを[[task_button_flag]]と[[vibration_flag]]で判断している．<br>
 ###時刻表示モード→バイブ時刻設定モード
 ` else {task_button_flag = true;vibration_flag = false;}`この部分に当たる．<br>
 バイブ時刻設定モードに移行するため[[task_button_flag]]はtureになる．<br>
