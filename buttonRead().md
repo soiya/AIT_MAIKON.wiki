@@ -39,11 +39,11 @@ void buttonRead(){
 モード切替判定の要の部分．<br>
 いまどのモードであるのかを[[task_button_flag]]と[[vibration_flag]]で判断している．<br>
 ###時刻表示モード→バイブ時刻設定モード
-` else {task_button_flag = true;vibration_flag = false;}`
-この部分に当たる．<br>
+` else {task_button_flag = true;vibration_flag = false;}`この部分に当たる．<br>
 バイブ時刻設定モードに移行するため[[task_button_flag]]はtureになる．<br>
 バイブ時刻設定中にバイブがご作動するのを防ぐため[[vibration_flag]]はfalseにする．
 ###バイブ時刻設定モード→時刻表示モード
+`if(task_button_flag) {task_button_flag = false; vibration_flag = true;}`この部分に当たる．<br>
 時刻表示モードに移行するため[[task_button_flag]]はfalseになる．<br>
 指定した時刻にバイブを起動できるように[[vibration_flag]]はtrueにする．
 
